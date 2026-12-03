@@ -1,7 +1,7 @@
 # Sreesankar S — Portfolio
 
 A static portfolio (HTML, CSS, vanilla JavaScript). No build step, no dependencies, no paid services, no backend.
-Every path is relative, so it works on a GitHub Pages project URL such as `https://sreesankar99.github.io/portfolio/`.
+Every path is relative, so it works on a GitHub Pages project URL such as `https://sreesankar99.github.io/`.
 
 ## Folder structure
 
@@ -47,18 +47,18 @@ To change the address, edit `person.email` in `assets/js/data.js` (and the two f
 
 ## Deploy to GitHub Pages
 
-1. Create a GitHub repository (e.g. `portfolio`) and upload everything in this folder (keep `index.html` at the top level).
+1. Create a GitHub repository (e.g. `sreesankar99.github.io`) and upload everything in this folder (keep `index.html` at the top level).
    ```
    git init && git add . && git commit -m "Initial portfolio"
    git branch -M main
-   git remote add origin https://github.com/sreesankar99/portfolio.git
+   git remote add origin https://github.com/sreesankar99/sreesankar99.github.io.git
    git push -u origin main
    ```
 2. Repository **Settings → Pages**. Under *Build and deployment* choose **Deploy from a branch**, branch `main`, folder `/ (root)`, then Save.
-3. Wait 1–2 minutes. Your site is at `https://sreesankar99.github.io/portfolio/`.
+3. Wait 1–2 minutes. Your site is at `https://sreesankar99.github.io/`.
    (Naming the repo `sreesankar99.github.io` serves it at the root URL instead.)
 4. After the first deploy, update `og:image` / `twitter:image` in `index.html` to the full URL, e.g.
-   `https://sreesankar99.github.io/portfolio/assets/images/profile.jpg`, so link previews show your photo.
+   `https://sreesankar99.github.io/assets/images/profile.jpg`, so link previews show your photo.
 
 ### Verify the live site
 - Photo, three project pictures, and fonts load; no broken images.

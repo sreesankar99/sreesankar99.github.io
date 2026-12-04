@@ -1,0 +1,957 @@
+%PDF-1.5
+%‚„œ”
+1 0 obj
+<<
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Author (Sreesankar S)
+/CreationDate (D\07220261002140026\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords (AI\057ML Engineer\054 Data Analyst\054 Generative AI\054 Python\054 FastAPI\054 SQL)
+/ModDate (D\07220261002140026\05300\04700\047)
+/Subject (Resume)
+/Title (Sreesankar S \055 AI\057ML Engineer \174 Data Analyst)
+/Trapped (\057False)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+/Outlines 9 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 19 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+/Annots [ 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 28 0 R ]
+>>
+endobj
+5 0 obj
+<<
+/Length 11448
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 45.68504 783.5433 cm
+q
+BT 1 0 0 1 0 3 Tm 168.5303 0 Td 24 TL /F2 21 Tf 0 0 0 rg (SREESANKAR S) Tj T* -168.5303 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 770.5433 cm
+q
+BT 1 0 0 1 0 2.5 Tm 87.9690 0 Td 13 TL /F2 10.5 Tf 0 0 0 rg (AI/ML Engineer | Data Analyst | Generative AI & Python Developer) Tj T* -87.9690 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 757.0433 cm
+q
+BT 1 0 0 1 0 2.7 Tm 122.9271 0 Td 11.5 TL /F1 8.8 Tf 0 0 0 rg (Kollam, Kerala, India | ) Tj .066667 .333333 .8 rg (7356975501) Tj 0 0 0 rg ( | ) Tj .066667 .333333 .8 rg (itsmesreesankar@gmail.com) Tj T* -122.9271 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 745.5433 cm
+q
+BT 1 0 0 1 0 2.7 Tm 59.4132 0 Td 11.5 TL /F1 8.8 Tf .066667 .333333 .8 rg (linkedin.com/in/sreesankar-s-shambu) Tj 0 0 0 rg ( | ) Tj .066667 .333333 .8 rg (github.com/sreesankar99) Tj 0 0 0 rg ( | ) Tj 0 0 0 rg (Portfolio: ) Tj .066667 .333333 .8 rg (sreesankar99.github.io) Tj T* -59.4132 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 725.5433 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 723.7433 cm
+q
+.8 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 665.7433 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46.3 Tm /F1 8.7 Tf 11 TL 0.371629 Tw (AI/ML Engineer and Data Analyst with strong Python and SQL skills and hands-on experience building Generative AI applications) Tj T* 0 Tw 2.223700 Tw (\(LLM integration, Retrieval-Augmented Generation \(RAG\) with pgvector, Whisper speech-to-text, computer vision, NLP\) and) Tj T* 0 Tw 1.576425 Tw (full-stack backends \(FastAPI, Flask, Next.js\). Built and deployed an Indian law RAG assistant with multilingual voice support.) Tj T* 0 Tw 3.053815 Tw (Skilled in data cleaning, EDA, feature engineering, machine learning, and interactive visualizations, including AI-powered) Tj T* 0 Tw 0.000000 Tw (natural-language analytics tools. Experienced across the full ML lifecycle. Currently pursuing a Professional Diploma in AI/ML.) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 45.68504 645.7433 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 643.9433 cm
+q
+.8 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 629.9433 cm
+q
+BT 1 0 0 1 0 2.3 Tm 11 TL /F2 8.7 Tf 0 0 0 rg (Languages & Backend:) Tj /F1 8.7 Tf ( Python, SQL, FastAPI, Flask, REST APIs, Next.js, Tailwind CSS, Git, GitHub) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 606.4433 cm
+q
+BT 1 0 0 1 0 13.3 Tm 11 TL /F2 8.7 Tf 0 0 0 rg (Generative AI & NLP:) Tj /F1 8.7 Tf ( LLM Integration, Prompt Engineering, OpenAI SDK, OpenRouter, Groq & Gemini LLM APIs,) Tj T* (Retrieval-Augmented Generation \(RAG\), Semantic Search, Vector Embeddings, NLP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 593.9433 cm
+q
+BT 1 0 0 1 0 2.3 Tm 11 TL /F2 8.7 Tf 0 0 0 rg (Databases & Deployment:) Tj /F1 8.7 Tf ( PostgreSQL \(Neon\), pgvector, Vector Search, Vercel, Render) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 570.4433 cm
+q
+BT 1 0 0 1 0 13.3 Tm 11 TL /F2 8.7 Tf 0 0 0 rg (Machine Learning:) Tj /F1 8.7 Tf ( Machine Learning, Deep Learning, Scikit-learn, TensorFlow, Keras, PyTorch, Random Forest, K-Means) Tj T* (Clustering, Feature Engineering, Model Evaluation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 546.9433 cm
+q
+BT 1 0 0 1 0 13.3 Tm 11 TL /F2 8.7 Tf 0 0 0 rg (Data Analysis & Visualization:) Tj /F1 8.7 Tf ( Pandas, NumPy, Exploratory Data Analysis \(EDA\), Data Cleaning, Data Visualization, Matplotlib,) Tj T* (Seaborn, Plotly, Streamlit Dashboards) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 534.4433 cm
+q
+BT 1 0 0 1 0 2.3 Tm 11 TL /F2 8.7 Tf 0 0 0 rg (Computer Vision & Speech:) Tj /F1 8.7 Tf ( Computer Vision, YOLO, EasyOCR, Whisper \(Speech-to-Text\), Web Speech API, Multimodal AI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 514.4433 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 512.6433 cm
+q
+.8 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 494.1433 cm
+q
+BT 1 0 0 1 0 2.6 Tm 12 TL /F2 9.4 Tf 0 0 0 rg (Indian Law RAG Assistant ) Tj /F1 8.8 Tf (| Next.js, FastAPI, Neon PostgreSQL, pgvector, Google Gemini, Tailwind CSS) Tj 0 0 0 rg ( | ) Tj .066667 .333333 .8 rg (GitHub) Tj 0 0 0 rg ( | ) Tj .066667 .333333 .8 rg (Live Demo) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 471.1433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 1.318988 Tw (Built a full-stack, AI-powered legal search application allowing users to query Indian Laws \(BNS, IPC, Constitution\) in plain) Tj T* 0 Tw -0.5 0 Td (natural language.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 448.1433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 1.387538 Tw (Engineered a robust Retrieval-Augmented Generation \(RAG\) pipeline using pgvector and Gemini embeddings to guarantee) Tj T* 0 Tw -0.5 0 Td (strictly grounded, hallucination-free legal answers.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 425.1433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 1.874738 Tw (Implemented a hybrid search mechanism combining exact section-number lookups with semantic vector search, including) Tj T* 0 Tw -0.5 0 Td (automated mapping of legacy IPC sections to new BNS laws.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 402.1433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 0.881213 Tw (Integrated Web Speech API for multilingual voice input \(Speech-to-Text\) and voice output \(Text-to-Speech\) in English, Hindi,) Tj T* 0 Tw -0.5 0 Td (and Malayalam.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 379.1433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 1.462429 Tw (Deployed a production-ready architecture using Vercel \(Frontend\) and Render \(Backend\), connecting to a serverless Neon) Tj T* 0 Tw -0.5 0 Td (PostgreSQL database.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 363.6433 cm
+q
+BT 1 0 0 1 0 2.6 Tm 12 TL /F2 9.4 Tf 0 0 0 rg (AI Voice Assistant ) Tj /F1 8.8 Tf (| Python, FastAPI, Groq & Gemini LLM APIs, Whisper, EasyOCR, YOLO, PyTorch) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 340.6433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 1.425015 Tw (Built a modular, Python-based personal AI assistant integrating speech recognition, LLM-based conversation, memory, and) Tj T* 0 Tw -0.5 0 Td (multimodal vision, designed with backend extensibility in mind.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 317.6433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 0.052423 Tw (Implemented OCR \(EasyOCR\) and object detection \(YOLO\) for multimodal recognition, and integrated Whisper \(speech-to-text\)) Tj T* 0 Tw -0.5 0 Td (with Groq & Gemini LLM APIs for voice-based conversational interaction.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 294.6433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 1.236173 Tw (Currently developing a FastAPI-based service layer to expose the assistant as an API for cross-device \(smartphone/laptop\)) Tj T* 0 Tw -0.5 0 Td (access, demonstrating the ability to work across the full data and AI application stack.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 279.1433 cm
+q
+BT 1 0 0 1 0 2.6 Tm 12 TL /F2 9.4 Tf 0 0 0 rg (AI Business Analytics Assistant ) Tj /F1 8.8 Tf (| Python, Streamlit, Pandas, NumPy, Plotly, OpenRouter, OpenAI SDK) Tj 0 0 0 rg ( | ) Tj .066667 .333333 .8 rg (GitHub) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 256.1433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 0.804336 Tw (Developed an AI-powered business analytics application enabling non-technical users to upload CSV/Excel datasets and ask) Tj T* 0 Tw -0.5 0 Td (questions in natural language to obtain data-driven insights, removing the need for manual analysis code.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 233.1433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 0.491438 Tw (Implemented automated dataset profiling and AI-generated Python code execution, translating natural language questions into) Tj T* 0 Tw -0.5 0 Td (structured insights and interactive Plotly/Streamlit visualizations.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 210.1433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 2.592842 Tw (Delivered dashboarding features including multi-sheet worksheet selection and session-based conversation history for a) Tj T* 0 Tw -0.5 0 Td (persistent, context-aware, repeatable self-service analytics workflow.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 194.6433 cm
+q
+BT 1 0 0 1 0 2.6 Tm 12 TL /F2 9.4 Tf 0 0 0 rg (Cyber Security Threat Detection \(Data Analysis & ML\) ) Tj /F1 8.8 Tf (| Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn) Tj 0 0 0 rg ( | ) Tj .066667 .333333 .8 rg (GitHub) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 171.6433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 1.887559 Tw (Developed a machine learning model to classify network traffic as Normal or Attack and identify attack categories, using) Tj T* 0 Tw -0.5 0 Td (Random Forest classification and K-Means clustering to detect and categorize traffic anomalies.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 148.6433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 0.158162 Tw (Conducted end-to-end data analysis, including data cleaning, preprocessing, feature engineering, and exploratory data analysis) Tj T* 0 Tw -0.5 0 Td (\(EDA\), to build production-quality input pipelines.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 125.6433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 1.145500 Tw (Analyzed traffic behavior patterns to predict the likely cause of an attack and generated prevention suggestions from model) Tj T* 0 Tw -0.5 0 Td (output, demonstrating root-cause analysis, data storytelling, and end-to-end problem-solving from raw data to actionable results.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 105.6433 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 103.8433 cm
+q
+.8 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 89.8433 cm
+q
+BT 1 0 0 1 0 2.3 Tm 11 TL /F2 8.7 Tf 0 0 0 rg (Diploma in Computer Engineering) Tj /F1 8.7 Tf ( | Aug 2017 - Nov 2021) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 78.8433 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 8.7 Tf 11 TL (Government Polytechnic College, Punalur, Kollam, Kerala | CGPA: 7.27) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 58.8433 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (CERTIFICATIONS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 57.0433 cm
+q
+.8 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 43.0433 cm
+q
+BT 1 0 0 1 2 2.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 2.3 Tm /F1 8.7 Tf 11 TL .5 0 Td (Professional Diploma in Artificial Intelligence and Machine Learning - IPCS Global, Kollam, Kerala) Tj T* -0.5 0 Td ET
+Q
+Q
+ 
+
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+>>
+endobj
+10 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 256.9818 757.9833 305.9098 768.5433 ]
+/A <<
+/S /URI
+/URI (tel\072\053917356975501)
+>>
+>>
+endobj
+11 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 313.0906 757.9833 426.6634 768.5433 ]
+/A <<
+/S /URI
+/URI (mailto\072itsmesreesankar\100gmail\056com)
+>>
+>>
+endobj
+12 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 105.0982 746.4833 250.8262 757.0433 ]
+/A <<
+/S /URI
+/URI (https\072\057\057www\056linkedin\056com\057in\057sreesankar\055s\055shambu)
+>>
+>>
+endobj
+13 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 258.007 746.4833 356.8046 757.0433 ]
+/A <<
+/S /URI
+/URI (https\072\057\057github\056com\057sreesankar99)
+>>
+>>
+endobj
+14 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 401.1566 746.4833 490.1774 757.0433 ]
+/A <<
+/S /URI
+/URI (https\072\057\057sreesankar99\056github\056io\057)
+>>
+>>
+endobj
+15 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 476.5296 493.9233 503.9152 504.7233 ]
+/A <<
+/S /URI
+/URI (https\072\057\057github\056com\057sreesankar99\057indian\055law\055rag\055assistant)
+>>
+>>
+endobj
+16 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 511.096 493.9233 553.1512 504.7233 ]
+/A <<
+/S /URI
+/URI (https\072\057\057indian\055law\055rag\055assistant\055ftsi\056vercel\056app)
+>>
+>>
+endobj
+17 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 473.3312 278.9233 500.7168 289.7233 ]
+/A <<
+/S /URI
+/URI (https\072\057\057github\056com\057sreesankar99\057AI\055Business\137Analytics\137Assistant)
+>>
+>>
+endobj
+18 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 524.4242 194.4233 551.8098 205.2233 ]
+/A <<
+/S /URI
+/URI (https\072\057\057github\056com\057sreesankar99\057Cyber\055Threat\055detection)
+>>
+>>
+endobj
+19 0 obj
+<<
+/Length 11653
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 45.68504 783.5433 cm
+q
+BT 1 0 0 1 0 3 Tm 168.5303 0 Td 24 TL /F2 21 Tf 0 0 0 rg (SREESANKAR S) Tj T* -168.5303 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 770.5433 cm
+q
+BT 1 0 0 1 0 2.5 Tm 50.8988 0 Td 13 TL /F2 10.5 Tf 0 0 0 rg (AI/ML Engineer | Data Analyst | Data Science | Generative AI & Python Developer) Tj T* -50.8988 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 757.0433 cm
+q
+BT 1 0 0 1 0 2.7 Tm 122.9271 0 Td 11.5 TL /F1 8.8 Tf 0 0 0 rg (Kollam, Kerala, India | ) Tj .066667 .333333 .8 rg (7356975501) Tj 0 0 0 rg ( | ) Tj .066667 .333333 .8 rg (itsmesreesankar@gmail.com) Tj T* -122.9271 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 745.5433 cm
+q
+BT 1 0 0 1 0 2.7 Tm 59.4132 0 Td 11.5 TL /F1 8.8 Tf .066667 .333333 .8 rg (linkedin.com/in/sreesankar-s-shambu) Tj 0 0 0 rg ( | ) Tj .066667 .333333 .8 rg (github.com/sreesankar99) Tj 0 0 0 rg ( | ) Tj 0 0 0 rg (Portfolio: ) Tj .066667 .333333 .8 rg (sreesankar99.github.io) Tj T* -59.4132 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 725.5433 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 723.7433 cm
+q
+.8 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 665.7433 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46.3 Tm /F1 8.7 Tf 11 TL 0.510174 Tw (AI/ML Engineer and Data Analyst with strong Python and SQL skills and hands-on experience in data science and Generative AI) Tj T* 0 Tw 1.901800 Tw (\(LLM integration, Retrieval-Augmented Generation \(RAG\) with pgvector, Whisper speech-to-text, computer vision, NLP\), plus) Tj T* 0 Tw 1.576425 Tw (full-stack backends \(FastAPI, Flask, Next.js\). Built and deployed an Indian law RAG assistant with multilingual voice support.) Tj T* 0 Tw 2.384585 Tw (Skilled in data cleaning, EDA, feature engineering, predictive modeling, and interactive visualizations, including AI-powered) Tj T* 0 Tw 0.000000 Tw (natural-language analytics tools. Completed a Professional Diploma in Artificial Intelligence and Machine Learning.) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 45.68504 645.7433 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 643.9433 cm
+q
+.8 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 629.9433 cm
+q
+BT 1 0 0 1 0 2.3 Tm 11 TL /F2 8.7 Tf 0 0 0 rg (Languages & Backend:) Tj /F1 8.7 Tf ( Python, SQL, FastAPI, Flask, REST APIs, Next.js, Tailwind CSS, Git, GitHub) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 606.4433 cm
+q
+BT 1 0 0 1 0 13.3 Tm 11 TL /F2 8.7 Tf 0 0 0 rg (Generative AI & NLP:) Tj /F1 8.7 Tf ( LLM Integration, Large Language Models \(LLMs\), Prompt Engineering, OpenAI SDK, OpenRouter, Groq &) Tj T* (Gemini LLM APIs, Retrieval-Augmented Generation \(RAG\), Semantic Search, Vector Embeddings, NLP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 593.9433 cm
+q
+BT 1 0 0 1 0 2.3 Tm 11 TL /F2 8.7 Tf 0 0 0 rg (Databases & Deployment:) Tj /F1 8.7 Tf ( PostgreSQL \(Neon\), pgvector, Vector Search, Vercel, Render) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 559.4433 cm
+q
+BT 1 0 0 1 0 24.3 Tm 11 TL /F2 8.7 Tf 0 0 0 rg (Machine Learning & Data Science:) Tj /F1 8.7 Tf ( Machine Learning, Deep Learning, Supervised & Unsupervised Learning, Scikit-learn,) Tj T* (TensorFlow, Keras, PyTorch, Random Forest, K-Means Clustering, Classification, Predictive Modeling, Anomaly Detection,) Tj T* (Feature Engineering, Model Evaluation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 535.9433 cm
+q
+BT 1 0 0 1 0 13.3 Tm 11 TL /F2 8.7 Tf 0 0 0 rg (Data Analysis & Visualization:) Tj /F1 8.7 Tf ( Pandas, NumPy, Data Analysis, Data Cleaning, Data Preprocessing, Exploratory Data Analysis) Tj T* (\(EDA\), Data Visualization, Data Storytelling, Matplotlib, Seaborn, Plotly, Streamlit Dashboards) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 523.4433 cm
+q
+BT 1 0 0 1 0 2.3 Tm 11 TL /F2 8.7 Tf 0 0 0 rg (Computer Vision & Speech:) Tj /F1 8.7 Tf ( Computer Vision, YOLO, EasyOCR, Whisper \(Speech-to-Text\), Web Speech API, Multimodal AI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 503.4433 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 501.6433 cm
+q
+.8 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 483.1433 cm
+q
+BT 1 0 0 1 0 2.6 Tm 12 TL /F2 9.4 Tf 0 0 0 rg (Indian Law RAG Assistant ) Tj /F1 8.8 Tf (| Next.js, FastAPI, Neon PostgreSQL, pgvector, Google Gemini, Tailwind CSS) Tj 0 0 0 rg ( | ) Tj .066667 .333333 .8 rg (GitHub) Tj 0 0 0 rg ( | ) Tj .066667 .333333 .8 rg (Live Demo) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 460.1433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 1.318988 Tw (Built a full-stack, AI-powered legal search application allowing users to query Indian Laws \(BNS, IPC, Constitution\) in plain) Tj T* 0 Tw -0.5 0 Td (natural language.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 437.1433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 1.387538 Tw (Engineered a robust Retrieval-Augmented Generation \(RAG\) pipeline using pgvector and Gemini embeddings to guarantee) Tj T* 0 Tw -0.5 0 Td (strictly grounded, hallucination-free legal answers.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 414.1433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 1.874738 Tw (Implemented a hybrid search mechanism combining exact section-number lookups with semantic vector search, including) Tj T* 0 Tw -0.5 0 Td (automated mapping of legacy IPC sections to new BNS laws.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 391.1433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 0.881213 Tw (Integrated Web Speech API for multilingual voice input \(Speech-to-Text\) and voice output \(Text-to-Speech\) in English, Hindi,) Tj T* 0 Tw -0.5 0 Td (and Malayalam.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 368.1433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 1.462429 Tw (Deployed a production-ready architecture using Vercel \(Frontend\) and Render \(Backend\), connecting to a serverless Neon) Tj T* 0 Tw -0.5 0 Td (PostgreSQL database.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 352.6433 cm
+q
+BT 1 0 0 1 0 2.6 Tm 12 TL /F2 9.4 Tf 0 0 0 rg (AI Voice Assistant ) Tj /F1 8.8 Tf (| Python, FastAPI, Groq & Gemini LLM APIs, Whisper, EasyOCR, YOLO, PyTorch) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 329.6433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 1.425015 Tw (Built a modular, Python-based personal AI assistant integrating speech recognition, LLM-based conversation, memory, and) Tj T* 0 Tw -0.5 0 Td (multimodal vision, designed with backend extensibility in mind.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 306.6433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 0.052423 Tw (Implemented OCR \(EasyOCR\) and object detection \(YOLO\) for multimodal recognition, and integrated Whisper \(speech-to-text\)) Tj T* 0 Tw -0.5 0 Td (with Groq & Gemini LLM APIs for voice-based conversational interaction.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 283.6433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 1.236173 Tw (Currently developing a FastAPI-based service layer to expose the assistant as an API for cross-device \(smartphone/laptop\)) Tj T* 0 Tw -0.5 0 Td (access, demonstrating the ability to work across the full data and AI application stack.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 268.1433 cm
+q
+BT 1 0 0 1 0 2.6 Tm 12 TL /F2 9.4 Tf 0 0 0 rg (AI Business Analytics Assistant ) Tj /F1 8.8 Tf (| Python, Streamlit, Pandas, NumPy, Plotly, OpenRouter, OpenAI SDK) Tj 0 0 0 rg ( | ) Tj .066667 .333333 .8 rg (GitHub) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 245.1433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 0.804336 Tw (Developed an AI-powered business analytics application enabling non-technical users to upload CSV/Excel datasets and ask) Tj T* 0 Tw -0.5 0 Td (questions in natural language to obtain data-driven insights, removing the need for manual analysis code.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 222.1433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 0.491438 Tw (Implemented automated dataset profiling and AI-generated Python code execution, translating natural language questions into) Tj T* 0 Tw -0.5 0 Td (structured insights and interactive Plotly/Streamlit visualizations.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 199.1433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 2.592842 Tw (Delivered dashboarding features including multi-sheet worksheet selection and session-based conversation history for a) Tj T* 0 Tw -0.5 0 Td (persistent, context-aware, repeatable self-service analytics workflow.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 183.6433 cm
+q
+BT 1 0 0 1 0 2.6 Tm 12 TL /F2 9.4 Tf 0 0 0 rg (Cyber Security Threat Detection \(Data Analysis & ML\) ) Tj /F1 8.8 Tf (| Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn) Tj 0 0 0 rg ( | ) Tj .066667 .333333 .8 rg (GitHub) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 160.6433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 1.887559 Tw (Developed a machine learning model to classify network traffic as Normal or Attack and identify attack categories, using) Tj T* 0 Tw -0.5 0 Td (Random Forest classification and K-Means clustering to detect and categorize traffic anomalies.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 137.6433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 0.158162 Tw (Conducted end-to-end data analysis, including data cleaning, preprocessing, feature engineering, and exploratory data analysis) Tj T* 0 Tw -0.5 0 Td (\(EDA\), to build production-quality input pipelines.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 114.6433 cm
+q
+BT 1 0 0 1 2 13.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.3 Tm /F1 8.7 Tf 11 TL .5 0 Td 1.145500 Tw (Analyzed traffic behavior patterns to predict the likely cause of an attack and generated prevention suggestions from model) Tj T* 0 Tw -0.5 0 Td (output, demonstrating root-cause analysis, data storytelling, and end-to-end problem-solving from raw data to actionable results.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 94.6433 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 92.8433 cm
+q
+.8 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 78.8433 cm
+q
+BT 1 0 0 1 0 2.3 Tm 11 TL /F2 8.7 Tf 0 0 0 rg (Diploma in Computer Engineering) Tj /F1 8.7 Tf ( | Aug 2017 - Nov 2021) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 67.8433 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 8.7 Tf 11 TL (Government Polytechnic College, Punalur, Kollam, Kerala | CGPA: 7.27) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 47.8433 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (CERTIFICATIONS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 46.0433 cm
+q
+.8 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 32.0433 cm
+q
+BT 1 0 0 1 2 2.3 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 2.3 Tm /F1 8.7 Tf 11 TL .5 0 Td (Professional Diploma in Artificial Intelligence and Machine Learning - IPCS Global, Kollam, Kerala) Tj T* -0.5 0 Td ET
+Q
+Q
+ 
+
+endstream
+endobj
+20 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 256.9818 757.9833 305.9098 768.5433 ]
+/A <<
+/S /URI
+/URI (tel\072\053917356975501)
+>>
+>>
+endobj
+21 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 313.0906 757.9833 426.6634 768.5433 ]
+/A <<
+/S /URI
+/URI (mailto\072itsmesreesankar\100gmail\056com)
+>>
+>>
+endobj
+22 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 105.0982 746.4833 250.8262 757.0433 ]
+/A <<
+/S /URI
+/URI (https\072\057\057www\056linkedin\056com\057in\057sreesankar\055s\055shambu)
+>>
+>>
+endobj
+23 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 258.007 746.4833 356.8046 757.0433 ]
+/A <<
+/S /URI
+/URI (https\072\057\057github\056com\057sreesankar99)
+>>
+>>
+endobj
+24 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 401.1566 746.4833 490.1774 757.0433 ]
+/A <<
+/S /URI
+/URI (https\072\057\057sreesankar99\056github\056io\057)
+>>
+>>
+endobj
+25 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 476.5296 482.9233 503.9152 493.7233 ]
+/A <<
+/S /URI
+/URI (https\072\057\057github\056com\057sreesankar99\057indian\055law\055rag\055assistant)
+>>
+>>
+endobj
+26 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 511.096 482.9233 553.1512 493.7233 ]
+/A <<
+/S /URI
+/URI (https\072\057\057indian\055law\055rag\055assistant\055ftsi\056vercel\056app)
+>>
+>>
+endobj
+27 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 473.3312 267.9233 500.7168 278.7233 ]
+/A <<
+/S /URI
+/URI (https\072\057\057github\056com\057sreesankar99\057AI\055Business\137Analytics\137Assistant)
+>>
+>>
+endobj
+28 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 524.4242 183.4233 551.8098 194.2233 ]
+/A <<
+/S /URI
+/URI (https\072\057\057github\056com\057sreesankar99\057Cyber\055Threat\055detection)
+>>
+>>
+endobj
+xref
+0 29
+0000000000 65535 f 
+0000000015 00000 n 
+0000000445 00000 n 
+0000000504 00000 n 
+0000000569 00000 n 
+0000000844 00000 n 
+0000012345 00000 n 
+0000012386 00000 n 
+0000012493 00000 n 
+0000012605 00000 n 
+0000012626 00000 n 
+0000012788 00000 n 
+0000012968 00000 n 
+0000013181 00000 n 
+0000013365 00000 n 
+0000013553 00000 n 
+0000013775 00000 n 
+0000013988 00000 n 
+0000014217 00000 n 
+0000014434 00000 n 
+0000026141 00000 n 
+0000026303 00000 n 
+0000026483 00000 n 
+0000026696 00000 n 
+0000026880 00000 n 
+0000027068 00000 n 
+0000027290 00000 n 
+0000027503 00000 n 
+0000027732 00000 n 
+trailer
+<<
+/Size 29
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+27949
+%%EOF

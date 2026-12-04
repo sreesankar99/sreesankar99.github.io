@@ -133,7 +133,7 @@ window.PORTFOLIO = {
        image: "assets/images/projects/indian-law-app.png",
        imageAlt:
          "Screenshot of the Indian Law Assistant web app showing a search bar and legal answer."
-    }
+    },
     {
       id: "voice-assistant",
       title: "AI Voice Assistant",

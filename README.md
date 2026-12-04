@@ -47,7 +47,11 @@ To change the address, edit `person.email` in `assets/js/data.js` (and the two f
 
 ## Deploy to GitHub Pages
 
+<<<<<<< HEAD
 1. Create a GitHub repository (e.g. `sreesankar99.github.io`) and upload everything in this folder (keep `index.html` at the top level).
+=======
+1. Create a GitHub repository (e.g. `sreesankar.github.io`) and upload everything in this folder (keep `index.html` at the top level).
+>>>>>>> f7d4430 (Add Indian Law RAG project, fix data.js, update README)
    ```
    git init && git add . && git commit -m "Initial portfolio"
    git branch -M main

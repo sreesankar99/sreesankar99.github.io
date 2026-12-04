@@ -86,6 +86,34 @@ window.PORTFOLIO = {
               and change the path. Remove the line to hide the picture.
      To add a project: copy one block, change the text, done. */
   projects: [
+
+    {
+      id: "indian-law-rag-assistant",
+      title: "Indian Law RAG Assistant",
+      status: "completed",
+      summary: 
+        "An AI-powered full-stack web application that helps Indian citizens understand laws (BNS, IPC, Constitution) in plain language. It uses a RAG pipeline to provide strictly grounded, hallucination-free answers with voice support in English, Hindi, and Malayalam.",
+      tech: [
+        "Python",
+        "Next.js", 
+        "FastAPI", 
+        "Neon PostgreSQL", 
+        "Pgvector",
+        "Google Gemini", 
+        "Tailwind CSS"],
+      features: [
+      "Retrieval-Augmented Generation (RAG) pipeline for accurate legal answers.",
+      "Hybrid search combining exact section lookup with semantic vector search.",
+      "Automated mapping of legacy IPC sections to new BNS laws.",
+      "Voice input (Speech-to-Text) and output (Text-to-Speech).",
+      "Multilingual support: English, Hindi, and Malayalam."
+      ],
+      github: "https://github.com/sreesankar99/indian-law-rag-assistant",
+      demo: "https://indian-law-rag-assistant-ftsi.vercel.app",
+      image: "assets/images/projects/indian-law-app.png", // Matches your screenshot path
+      imageAlt:
+      "Screenshot of the Indian Law Assistant web app showing a search bar and legal answer."
+    },
     {
        id: "indian-law-rag-assistant",
        title: "Indian Law RAG Assistant",
